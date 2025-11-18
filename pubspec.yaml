@@ -1,0 +1,39 @@
+name: ecommerce_app
+description: A simple to-do list app with Firebase
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.15.2  # Make sure this is the latest stable version
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.4.4
+  flutter_native_splash: ^2.4.0
+  cupertino_icons: ^1.0.8
+  intl: ^0.19.0
+  provider: ^6.1.5+1
+  google_fonts: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/lamp.png
+
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/lamp.png
+
+  web: true
